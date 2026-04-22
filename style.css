@@ -1,0 +1,372 @@
+header {
+    text-align: center;
+    padding: 80px;
+    font-family: "Arial"; 
+    font-size: 40px;
+    color:#ffffff;
+    letter-spacing: 2px;
+    -webkit-text-stroke: 2px #A67C52;
+    
+    background-image: url('images/aroma.jpg'); 
+    
+    /* Основні налаштування фону */
+    background-size: cover;
+    background-position: center bottom 40%; /* Центрує картинку */
+    background-repeat: no-repeat; /* Картинка не дублюється */
+    
+    /* Розміри та відступи, щоб текст був по центру */
+    min-height: 40px;           /* Мінімальна висота блоку з фоном */
+    display: flex;               /* Використовуємо Flexbox для центрування тексту */
+    justify-content: center;     /* Центрує текст по горизонталі */
+    align-items: center;         /* Центрує текст по вертикалі */
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    margin: 0;
+    min-height: 100vh;
+    flex-direction: column;
+    font-family: Arial;
+    background:rgb(255, 252, 247);
+    
+}
+
+main {
+    flex: 1;
+}
+
+.hero {
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 40px 30px;
+    font-family: "Century Gothic"; 
+    font-size: 18px;
+}
+
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    background: white;
+    padding: 70px 0;
+    font-family: "Century Gothic"; 
+    
+}
+
+.features div {
+    text-align: center;
+    width: 30%;
+    
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+    font-family: "Century Gothic"; 
+}
+
+.product {
+    background: white;
+    padding: 30px;
+    gap: 10px;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-family: "Century Gothic"; 
+    margin-bottom: 80px;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.reviews {
+    background: #eee;
+    padding: 30px;
+    text-align: center;
+}
+
+.promo {
+    background: orange;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    font-size: 20px;
+}
+
+
+nav {
+    background: #DEB887;
+    display: flex;
+    justify-content: left;
+    position: sticky; /* Меню "прилипає" до верху */
+    top: 0;           /* Фіксується саме на верхньому краї */
+    z-index: 1000;    /* еню буде поверх інших елементів */
+    width: 100%;
+}
+
+nav a {
+    color: white;
+    padding: 10px;
+    margin: 5px 0;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #CD853F;
+}
+
+.nav-active {
+    background-color: #CD853F;
+    border-radius: 5px;
+}
+
+
+.flex {
+    display: flex;
+    justify-content: center;
+    align-content: start;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 30px;
+    font-family: "Century Gothic";
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    justify-content: center;
+    gap: 10px;
+    transition: 0.3s;
+
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+img {
+    width: 200px;
+}
+
+/* Анімація */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.card {
+    animation: fadeIn 2s;
+}
+
+button {
+    background:#c1a984;
+    color: white;
+    padding: 10px;
+    border: none;
+    transition: 0.3s;
+}
+
+
+.footer {
+    background: #252525;
+    height: 100%;
+    color: #eee;
+    padding-top: 20px; /* Створить відступ зверху всередині футера */    
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 16px;
+    padding-left: 40px;
+    padding-bottom: 30px;    
+}
+
+.footer-block {
+    flex: 1;
+    max-width: 200px;
+}
+
+.footer-block h3 {
+    margin-bottom: 10px;
+    color:#DEB887;
+    
+}
+
+.footer-block a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+    padding: 5px 0;
+    margin: 0;             /* Прибирає відступи з боків */
+    box-sizing: border-box; /* Важливо: враховує padding у ширину */
+    font-size: 16px;
+
+}
+
+.footer-block a:hover {
+    color: white;
+    transform: translateX(5px);
+    
+}
+
+
+.footer-bottom {
+    text-align: center;
+    padding: 7px 0; /* Зробіть відступ трохи більшим, щоб було акуратно */
+    background: #000;
+    width: 100%;     /* Повертаємо нормальну ширину */
+    box-sizing: border-box;
+    position: relative;      /* Щоб не вилітало з потоку */
+}
+
+
+.page-title-catalog {
+    text-align: center;      /* Вирівнює текст по центру */
+    font-size: 40px;         /* Задайте бажаний розмір (можна змінити на свій) */
+    margin: 40px 0;          /* Додає відступи зверху та знизу для простору */
+    font-family: "Century Gothic"
+}
+
+.page-title-contact {
+    text-align: center;      /* Вирівнює текст по центру */
+    font-size: 40px;         /* Задайте бажаний розмір (можна змінити на свій) */
+    margin: 40px 0;          /* Додає відступи зверху та знизу для простору */
+    font-family: "Century Gothic"
+}
+
+
+
+
+.about-page {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    font-family: 'Century Gothic', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.about-header {
+    text-align: center;
+    margin-bottom: 60px;
+    font-family: "Century Gothic"
+    
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+.about-text, .about-image {
+    flex: 1;
+
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.086);
+    width: 100%;
+    height: auto;
+    border-radius: 20px; /* Заокруглення, як на скріншоті */
+    
+    /* 1. Початковий стан: невидимий */
+    opacity: 0; 
+    
+    /* 2. Підключаємо анімацію */
+    animation-name: fadeIn;      /* Назва анімації, яку ми опишемо нижче */
+    animation-duration: 1.5s;   /* Тривалість появи (1.5 секунди) */
+    animation-timing-function: ease-out; /* Плавно спочатку, швидше в кінці */
+    animation-fill-mode: forwards; /* Зберегти картинку видимою після завершення */
+}
+
+/* Опис анімації "fadeIn" за допомогою ключових кадрів (keyframes) */
+@keyframes fadeIn {
+    0% {
+        opacity: 0; /* На початку анімації (0%) картинка повністю прозора */
+    }
+    100% {
+        opacity: 1;
+    }}
+
+
+.about-features {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: center;
+}
+
+.feature {
+    background: #fcf9f5;
+    padding: 30px;
+    border-radius: 15px;
+    flex: 1;
+}
+
+.contacts-wrapper {
+    display: flex;             /* Вмикаємо Flexbox */
+    justify-content: center;   /* Центруємо блоки на сторінці */
+    align-items: stretch; /* Важливо: розтягує обидва блоки до висоти найвищого */
+    gap: 80px;
+    font-family: "Century Gothic"
+    
+}
+
+.contact-info {
+    flex: 0 0 400px;          /* Фіксована ширина блоку з текстом */
+    padding-top: 50px;
+}
+
+.contact-form-container {
+    flex: 0 0 400px;           /* Фіксована ширина блоку з формою */
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+
+}
+
+
+
+.contact-form {
+    display: flex;
+    flex-direction: column; /* Ставить поля одне під одним */
+    gap: 15px;              /* Відступи між полями */
+}
+
+.contact-form input, 
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box; /* Важливо: щоб padding не ламав ширину */
+}
+
+.contact-form button {
+    padding: 12px;
+    background-color: #d4a373; /* Колір вашої теми */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #9e744f; /* Темніший колір при наведенні */
+}
