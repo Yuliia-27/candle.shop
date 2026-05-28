@@ -370,3 +370,147 @@ button {
 button:hover {
     background-color: #9e744f; /* Темніший колір при наведенні */
 }
+
+
+/* Головний контейнер (шикує верхню частину та нижні картки один під одним) */
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 60px; /* Відступ між верхнім блоком та картками знизу */
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Верхній блок: розділяє текст (ліворуч) та медіа (праворуч) */
+.about-main {
+    display: flex;
+    align-items: center;        /* Центрує текст по вертикалі відносно фото/відео */
+    justify-content: space-between; /* Текст максимально ліворуч, медіа — праворуч */
+    gap: 50px;                  /* Відстань між текстом та медіа-блоком */
+}
+
+/* Лівий блок з текстом */
+.about-text {
+    flex: 1; /* Дозволяє тексту адаптивно займати простір */
+    max-width: 450px; /* Щоб рядочки тексту не розтягувалися занадто сильно */
+}
+
+.about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Правий блок: розміщує фото та відео ПОРУЧ в один рядок */
+.about-media {
+    display: flex;
+    align-items: flex-end; /* Вирівнює їх по нижньому краю */
+    gap: 20px;             /* Відстань між фото та відео */
+}
+
+.about-image img {
+    width: 260px;        /* Тонко налаштовуємо однакову ширину */
+    height: 426px;       /* Задаємо однакову висоту (під вертикальний формат 9:16) */
+    object-fit: cover;   /* Фото заповнить блок і не стиснеться */
+    border-radius: 12px; /* Закруглені кути */
+    display: block;
+}
+
+/* Стилі для відео */
+.about-video-wrapper video {
+    width: 260px;        /* Точно така ж ширина, як у фото */
+    height: 426px;       /* Точно така ж висота, як у фото */
+    object-fit: cover;   /* Відео заповнить блок без чорних смуг по боках */
+    border-radius: 12px; /* Закруглені кути */
+    display: block;
+}
+
+/* Нижня частина: Картки переваг */
+.about-features {
+    display: flex;
+    justify-content: center; /* Центрує картки на сторінці */
+    gap: 30px;               /* Відстань між картками */
+    width: 100%;
+}
+
+/* Стилі самих карток */
+.feature {
+    background-color: #fcf9f5; /* Світло-бежевий фон */
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    width: 280px;
+}
+
+.feature h3 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.feature p {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Фонове затемнення сторінки (спочатку приховане) */
+.modal {
+    display: none; /* Ховаємо вікно за замовчуванням */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Напівпрозорий чорний фон */
+    justify-content: center;
+    align-items: center;
+}
+
+/* Контентне вікно */
+.modal-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    font-family: "Century Gothic"; 
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+/* Кнопка закриття (хрестик) */
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #aaa;
+}
+.close-modal:hover { color: #333; }
+
+/* Кнопки всередині вікна */
+.modal-buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.btn-primary, .btn-secondary {
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-family: "Century Gothic"; 
+    cursor: pointer;
+}
+.btn-primary { background-color: #a37a5c; color: white; border: none; }
+.btn-secondary { background-color: #f0f0f0; color: #333; border: 1px solid #ccc; }

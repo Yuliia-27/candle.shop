@@ -53,7 +53,7 @@
         <h3>Квіткова свічка</h3>
         <p>Легкий і ніжний букет квіткових нот</p>
         <span>150 грн</span>
-        <button>Купити</button>
+        <button class="buy-button">Купити</button> 
     </article>
 
     <article class="product">
@@ -61,7 +61,7 @@
         <h3>Цитрусова свічка</h3>
         <p>Яскравий аромат апельсина і лимона </p>
         <span>170 грн</span>
-        <button>Купити</button>
+        <button class="buy-button">Купити</button> 
     </article>
 
      <article class="product">
@@ -69,7 +69,7 @@
         <h3>Ванільна свічка</h3>
         <p>Теплий солодкий аромат</p>
         <span>170 грн</span>
-        <button>Купити</button>
+        <button class="buy-button">Купити</button> 
     </article>
 
 </section>
@@ -115,5 +115,48 @@
     <p>© 2026 Candle Shop | Всі права захищені</p>
 </div>
 </footer>
+<div id="cartModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3>Товар додано до кошика!</h3>
+        <p>Бажаєте оформити замовлення?</p>
+        <div class="modal-buttons">
+            <button id="continueShopping" class="btn-secondary">Продовжити покупки</button>
+            <a href="contact.html" class="btn-primary">Оформити замовлення</a>
+        </div>
+    </div>
+</div>
+<script>
+    // Отримуємо елементи
+    const modal = document.getElementById("cartModal");
+    const buyButtons = document.querySelectorAll(".buy-button"); // Ваші кнопки "Купити"
+    const closeX = document.querySelector(".close-modal");
+    const continueBtn = document.getElementById("continueShopping");
+
+    // Відкриваємо модальне вікно при натисканні на БУДЬ-ЯКУ кнопку "Купити"
+    buyButtons.forEach(button => {
+        button.addEventListener("click", (e) => {
+            e.preventDefault(); // Скасовуємо перехід, якщо це було посилання
+            modal.style.display = "flex"; // Показуємо вікно
+        });
+    });
+
+    // Закриваємо вікно при натисканні на хрестик
+    closeX.addEventListener("click", () => {
+        modal.style.display = "none";
+    });
+
+    // Закриваємо вікно при натисканні на "Продовжити покупки"
+    continueBtn.addEventListener("click", () => {
+        modal.style.display = "none";
+    });
+
+    // Закриваємо вікно, якщо клікнули в будь-яке місце поза віконцем
+    window.addEventListener("click", (e) => {
+        if (e.target === modal) {
+            modal.style.display = "none";
+        }
+    });
+</script>
 </body>
 </html>
